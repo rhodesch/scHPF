@@ -1,0 +1,16 @@
+name: scHPF-update
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - git
+  - igraph
+  - loompy
+  - matplotlib
+  - numba
+  - numpy
+  - pandas
+  - python
+  - scikit-learn
+  - scipy
+  - pip
